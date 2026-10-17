@@ -14,17 +14,16 @@
 
 **Core Expertise:**  
 - **Backend:** Node.js, Express, NestJS, AWS, Firebase, Supabase  
-- **Frontend:**  ReactJS, Tailwindcss, TypeScript
+- **Frontend:**  ReactJS, Nextjs, Tailwindcss, TypeScript
 - **Mobile**: Learning Flutter, Dart
 
 ---
-[![Portfolio](https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=firefox&logoColor=white)](https://yourportfolio.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=firefox&logoColor=white)](https://dev.ideategudy.tech)
 
-- **Blog:** [Dev.to](https://dev.to/ideategudy)
+- **Articles:** [My Articles](https://dev.ideategudy.tech/blog)
 
 ---
 **Contact:**  
-- 📄 [View my CV](https://drive.google.com/file/d/131xzO3sfyHhDgA88GFlPxYf75mRwg8Wg/view?usp=sharing)  
 - 📧 azonubigoodnews@gmail.com  
 
 ---
